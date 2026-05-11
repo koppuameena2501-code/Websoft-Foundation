@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>3D WEBSOFT FOUNDATION</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<style>
+    .card{
+width:50%;
+border:3px soild rgb(107, 246, 104) ;
+border-radius: 10px;
+margin:20px;
+justify-content: center;
+}
+.card-img{
+width:100%;
+height:250px;
+border-bottom-left-radius: 10px;
+border-bottom-right-radius: 10px;
+border-top-left-radius: 10px;
+border-top-right-radius: 10px;
+align-items: center;
+border: 2px solid black;
+}
+.cord-body{
+height:180px;
+padding:20px;
+font-family: Arial;
+justify-content: center;
+}
+.card-title{
+font-size: 22px;
+text-align: center;
+font-weight: bold;
+margin-bottom: 10px;
+}
+.rating{
+text-align: center;
+color:goldenrod;
+margin-bottom:20px;
+}
+.course-details div{
+margin-bottom: 15px;
+}
+.card-footer{
+display:grid;
+grid-template-columns: 6fr 6fr;
+}
+.btn-enroll{
+text-align: center;
+font-size: 20px;
+font-family: Arial;
+background-color: blue;
+color:white;
+border-bottom-left-radius: 10px ;
+justify-content: center;
+}
+.btn-share{
+text-align: center;
+font-size: 20px;
+font-family: arial;
+padding:10px;
+background-color: rgb(180, 254, 101);
+border-bottom-right-radius: 10px;
+}
+main{
+display: flex;
+flex-direction:column;
+align-items: center;
+border: 2px solid rgb(11, 11, 11);
+}
+.header{
+     background-color: rgb(237, 145, 222);
+     color: rgb(18, 17, 17);
+     font-size: large;
+     font-weight: bold;
+     text-align: center;
+     font-family: Arial;
+     padding:8px;
+     border-radius: 6px;
+     width: 100%;
+}
+</style>
+<body>
+    <main>
+        <div class="header"> ASP.NET COURSE </div>
+        <div class="card">
+     <div class="card-header">
+    <img src="./images/asp net.jpg" class="card-img">
+  </div>
+<div class="card-body">
+<div class="card-title"> Master The Future With <br> ASP.NET COURSE</div>
+
+<div class="rating">
+<span class="bi bi-star-fill"></span>
+<span class="bi bi-star-fill"></span>
+<span class="bi bi-star-fill"></span>
+<span class="bi bi-star-fill"></span>
+<span class="bi bi-star-fill"></span>
+<span>5</span>
+</div>
+<div class="course-details">
+<div><span class="bi bi-calendar-check-fill"></span><span>     start Date:  Very Soon</span></div>
+<div><span class="bi bi-person"></span><span> Faculty Nmae:   Mr.Santhosh Rathod</span></div>
+<div><span class="bi bi-clock"></span><span> Course Duration: 3 Months</span></div>
+</div>
+</div>
+<div class="card-footer">
+<div class="btn-enroll">Enroll</div>
+<div class="btn-share"><span class="bi bi-share"></span>share</div>
+</div>
+</div>
+
+    </main>
+</body>
+</html>
